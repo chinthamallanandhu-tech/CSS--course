@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>box sizing in css</title>
+        <style>
+            #CB{
+                background-color: brown;
+                color: aliceblue;
+                width: 400px;
+                height:300px;
+                padding-left:25px;
+                border:double chartreuse 4px;
+                box-sizing: content-box;
+
+            }
+            #BB{ 
+                background-color:pink;
+                color:black;
+                width: 400px;
+                height:300px;
+                padding-left:25px;
+                border:double chartreuse 4px;
+                box-sizing:border-box;
+
+
+            }
+        </style>
+    </head>
+    <body>
+        <div id="CB">this is content based sizing it extendeds the size the box using the padding and the border</div>
+        <br>
+        <div id="BB">this is a border based sizing which it adjust the size of the width and height </div>
+    </body>
+</html>

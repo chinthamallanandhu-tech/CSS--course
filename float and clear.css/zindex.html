@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>z index</title>
+        <style>
+        .special{
+        width:200px;
+        height: 200px;
+        margin-bottom: 20px;
+       
+       }
+       #two{
+        background-color:blueviolet;
+         position:absolute;
+         top:20px;
+         left:20px;
+       }
+       #one{
+        background-color:violet;
+       position: absolute;
+       top: 27px;
+       left: 2px;
+       z-index: 5;
+       }
+       
+
+        </style>
+    </head>
+    <body>
+        <div id="one" class="special"></div>
+        
+        <div id="two" class="special">
+              
+        </div>
+    </body>
+</html>
